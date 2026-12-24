@@ -109,7 +109,7 @@ calls a real model is tested against a small local stand-in server, not against 
 ## First search results
 
 These measure search only, so the mock model plays no part. Questions: the 37 answerable ones
-in the `llm-eval` test set, written by an AI and not yet checked by a person.
+in the `llm-eval` test set, drafted with an AI tool and then checked by a person.
 
 | Method | Best passage is on a right page | All needed pages in the top five |
 |---|---|---|
@@ -132,8 +132,8 @@ Run with a separate evaluation suite, `llm-eval`, on 25 December 2026: 51 questi
 | Typical time, slow time (95th percentile) | 3.0 s, 8.2 s |
 
 Vector search also got 40 of 40, and keyword 39. Each of those two gave one answer where the test
-expected "not found". Read all this with care: an AI wrote the questions and no person has checked
-them, and the app was improved after seeing which ones failed. New questions could well score lower.
+expected "not found". The questions were drafted with an AI tool and then checked by a
+person. Still, read this with care: the app was improved after seeing which ones failed. New questions could well score lower.
 
 ## Limits
 
